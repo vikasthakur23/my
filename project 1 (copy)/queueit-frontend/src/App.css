@@ -1,0 +1,17 @@
+body.light {
+    background-color: #ffffff;
+    color: #000000;
+  }
+  
+  body.dark {
+    background-color: #1a202c;
+    color: #ffffff;
+  }
+  
+  button {
+    transition: background-color 0.3s;
+  }
+  
+  .text-blue-500:hover {
+    text-decoration: underline;
+  }
